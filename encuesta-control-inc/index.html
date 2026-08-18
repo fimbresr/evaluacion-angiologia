@@ -40,13 +40,21 @@
             <label for="fumigacion"><input id="fumigacion" name="services" type="checkbox" value="fumigacion"> FUMIGACION</label>
             <label for="termonebulizacion"><input id="termonebulizacion" name="services" type="checkbox" value="termonebulizacion"> TERMONEBULIZACIÓN</label>
           </fieldset>
-          <p>1 2 3 4 5</p>
-          <p>MALO REGULAR BUENO MUY BUENO EXCELENTE</p>
+          <div class="scale-examples" aria-label="Escala de calificación de uno a cinco">
+            <div class="scale-example" data-score="1"><span class="scale-number">1</span><span class="face face-1" aria-hidden="true"></span><span>MALO</span></div>
+            <div class="scale-example" data-score="2"><span class="scale-number">2</span><span class="face face-2" aria-hidden="true"></span><span>REGULAR</span></div>
+            <div class="scale-example" data-score="3"><span class="scale-number">3</span><span class="face face-3" aria-hidden="true"></span><span>BUENO</span></div>
+            <div class="scale-example" data-score="4"><span class="scale-number">4</span><span class="face face-4" aria-hidden="true"></span><span>MUY BUENO</span></div>
+            <div class="scale-example" data-score="5"><span class="scale-number">5</span><span class="face face-5" aria-hidden="true"></span><span>EXCELENTE</span></div>
+          </div>
         </section>
 
         <section class="questions-table" aria-labelledby="questions-title">
           <h2 id="questions-title">Califique su nivel de satisfacción de acuerdo con las siguientes afirmaciones</h2>
-          <p>CALIFICACIONES: 1 2 3 4 5</p>
+          <div class="ratings-heading" aria-label="Calificaciones de uno a cinco">
+            <span>CALIFICACIONES</span>
+            <div class="rating-numbers"><span class="rating-number">1</span><span class="rating-number">2</span><span class="rating-number">3</span><span class="rating-number">4</span><span class="rating-number">5</span></div>
+          </div>
           <fieldset class="rating-grid">
             <legend>1.- ¿Está satisfecho con el servicio de Control que le brindamos?</legend>
             <label for="rating-1-1"><input id="rating-1-1" name="rating-1" type="radio" value="1"> 1</label>

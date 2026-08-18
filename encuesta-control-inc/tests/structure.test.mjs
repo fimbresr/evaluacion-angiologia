@@ -31,3 +31,24 @@ test('separa la fecha en día, mes y año', async () => {
   assert.match(html, new RegExp('<label for="fecha-mes">Mes</label>'));
   assert.match(html, new RegExp('<label for="fecha-anio">Año</label>'));
 });
+
+test('explica la escala con cinco caritas y numera las columnas de calificación', async () => {
+  const html = await readFile(htmlUrl, 'utf8');
+  assert.equal((html.match(/class="scale-example"/g) || []).length, 5);
+  assert.match(html, /data-score="1"/);
+  assert.match(html, /data-score="5"/);
+  assert.match(html, />MALO</i);
+  assert.match(html, />EXCELENTE</i);
+  assert.match(html, /class="ratings-heading"/);
+  assert.match(html, /class="rating-number"[^>]*>1</);
+  assert.match(html, /class="rating-number"[^>]*>5</);
+});
+
+test('incluye una versión autónoma sin recursos externos', async () => {
+  const standalone = await readFile(new URL('../encuesta-control-inc-distribuible.html', import.meta.url), 'utf8');
+  assert.match(standalone, /<style>[\s\S]+<\/style>/);
+  assert.match(standalone, /<script type="module">[\s\S]+<\/script>/);
+  assert.match(standalone, /src="data:image\/png;base64,/);
+  assert.doesNotMatch(standalone, /<link\s+rel="stylesheet"/);
+  assert.doesNotMatch(standalone, /src="assets\//);
+});
