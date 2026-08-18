@@ -22,14 +22,11 @@ test('incluye los tres controles solicitados', async () => {
   assert.match(html, /id="clear-button"/);
 });
 
-test('separa la fecha en día, mes y año', async () => {
+test('usa un solo selector de fecha con calendario', async () => {
   const html = await readFile(htmlUrl, 'utf8');
-  assert.match(html, /<input id="fecha-dia" name="fecha-dia" type="text">/);
-  assert.match(html, /<input id="fecha-mes" name="fecha-mes" type="text">/);
-  assert.match(html, /<input id="fecha-anio" name="fecha-anio" type="text">/);
-  assert.match(html, new RegExp('<label for="fecha-dia">Día</label>'));
-  assert.match(html, new RegExp('<label for="fecha-mes">Mes</label>'));
-  assert.match(html, new RegExp('<label for="fecha-anio">Año</label>'));
+  assert.match(html, /<label for="survey-date">FECHA<\/label>/);
+  assert.match(html, /<input id="survey-date" name="survey-date" type="date">/);
+  assert.doesNotMatch(html, /id="fecha-(dia|mes|anio)"/);
 });
 
 test('explica la escala con cinco caritas y numera las columnas de calificación', async () => {
@@ -51,4 +48,6 @@ test('incluye una versión autónoma sin recursos externos', async () => {
   assert.match(standalone, /src="data:image\/png;base64,/);
   assert.doesNotMatch(standalone, /<link\s+rel="stylesheet"/);
   assert.doesNotMatch(standalone, /src="assets\//);
+  assert.match(standalone, /<input id="survey-date" name="survey-date" type="date">/);
+  assert.doesNotMatch(standalone, /id="fecha-(dia|mes|anio)"/);
 });
