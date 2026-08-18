@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Encuesta de satisfacción | Control Inc.</title>
+  </head>
+  <body>
+    <main class="page-shell">
+      <form id="satisfaction-form" class="survey-page">
+        <header class="survey-header">
+          <img src="assets/control-inc-logo.png" alt="Control Inc.">
+          <h1>ENCUESTA DE SATISFACCIÓN</h1>
+          <div class="respondent-details">
+            <label for="date">FECHA</label>
+            <input id="date" name="date" type="text">
+            <label for="client">CLIENTE</label>
+            <input id="client" name="client" type="text">
+            <label for="staff">PERSONAL</label>
+            <input id="staff" name="staff" type="text">
+            <label for="position">PUESTO</label>
+            <input id="position" name="position" type="text">
+          </div>
+        </header>
+
+        <p class="intro">Nos gustaría recibir tus comentario para poder seguir mejorando nuestro servicio y logistica. Llena este formulario y comparte tus opiniones con nosotros</p>
+
+        <section class="service-rating" aria-labelledby="service-rating-title">
+          <h2 id="service-rating-title">* Seleccione el Servicio que se le brindo, por favor.</h2>
+          <fieldset>
+            <legend>Servicios</legend>
+            <label for="fumigacion"><input id="fumigacion" name="services" type="checkbox" value="fumigacion"> FUMIGACION</label>
+            <label for="termonebulizacion"><input id="termonebulizacion" name="services" type="checkbox" value="termonebulizacion"> TERMONEBULIZACIÓN</label>
+          </fieldset>
+          <p>1 2 3 4 5</p>
+          <p>MALO REGULAR BUENO MUY BUENO EXCELENTE</p>
+        </section>
+
+        <section class="questions-table" aria-labelledby="questions-title">
+          <h2 id="questions-title">Califique su nivel de satisfacción de acuerdo con las siguientes afirmaciones</h2>
+          <p>CALIFICACIONES: 1 2 3 4 5</p>
+          <fieldset>
+            <legend>1.- ¿Está satisfecho con el servicio de Control que le brindamos?</legend>
+            <label for="rating-1-1"><input id="rating-1-1" name="rating-1" type="radio" value="1"> 1</label>
+            <label for="rating-1-2"><input id="rating-1-2" name="rating-1" type="radio" value="2"> 2</label>
+            <label for="rating-1-3"><input id="rating-1-3" name="rating-1" type="radio" value="3"> 3</label>
+            <label for="rating-1-4"><input id="rating-1-4" name="rating-1" type="radio" value="4"> 4</label>
+            <label for="rating-1-5"><input id="rating-1-5" name="rating-1" type="radio" value="5"> 5</label>
+          </fieldset>
+          <fieldset>
+            <legend>2.- ¿El personal técnico del servicio fue amable y profesional?</legend>
+            <label for="rating-2-1"><input id="rating-2-1" name="rating-2" type="radio" value="1"> 1</label>
+            <label for="rating-2-2"><input id="rating-2-2" name="rating-2" type="radio" value="2"> 2</label>
+            <label for="rating-2-3"><input id="rating-2-3" name="rating-2" type="radio" value="3"> 3</label>
+            <label for="rating-2-4"><input id="rating-2-4" name="rating-2" type="radio" value="4"> 4</label>
+            <label for="rating-2-5"><input id="rating-2-5" name="rating-2" type="radio" value="5"> 5</label>
+          </fieldset>
+          <fieldset>
+            <legend>3.- ¿El personal técnico del servicio llego puntualmente en la fecha y hora acordada?</legend>
+            <label for="rating-3-1"><input id="rating-3-1" name="rating-3" type="radio" value="1"> 1</label>
+            <label for="rating-3-2"><input id="rating-3-2" name="rating-3" type="radio" value="2"> 2</label>
+            <label for="rating-3-3"><input id="rating-3-3" name="rating-3" type="radio" value="3"> 3</label>
+            <label for="rating-3-4"><input id="rating-3-4" name="rating-3" type="radio" value="4"> 4</label>
+            <label for="rating-3-5"><input id="rating-3-5" name="rating-3" type="radio" value="5"> 5</label>
+          </fieldset>
+          <fieldset>
+            <legend>4.- ¿El personal técnico brindo asesoría?</legend>
+            <label for="rating-4-1"><input id="rating-4-1" name="rating-4" type="radio" value="1"> 1</label>
+            <label for="rating-4-2"><input id="rating-4-2" name="rating-4" type="radio" value="2"> 2</label>
+            <label for="rating-4-3"><input id="rating-4-3" name="rating-4" type="radio" value="3"> 3</label>
+            <label for="rating-4-4"><input id="rating-4-4" name="rating-4" type="radio" value="4"> 4</label>
+            <label for="rating-4-5"><input id="rating-4-5" name="rating-4" type="radio" value="5"> 5</label>
+          </fieldset>
+          <fieldset>
+            <legend>5.- ¿El personal técnico es ágil y eficaz en el servicio?</legend>
+            <label for="rating-5-1"><input id="rating-5-1" name="rating-5" type="radio" value="1"> 1</label>
+            <label for="rating-5-2"><input id="rating-5-2" name="rating-5" type="radio" value="2"> 2</label>
+            <label for="rating-5-3"><input id="rating-5-3" name="rating-5" type="radio" value="3"> 3</label>
+            <label for="rating-5-4"><input id="rating-5-4" name="rating-5" type="radio" value="4"> 4</label>
+            <label for="rating-5-5"><input id="rating-5-5" name="rating-5" type="radio" value="5"> 5</label>
+          </fieldset>
+          <fieldset>
+            <legend>6.- ¿El personal técnico usa adecuamente el aquipo de proteccion personal?</legend>
+            <label for="rating-6-1"><input id="rating-6-1" name="rating-6" type="radio" value="1"> 1</label>
+            <label for="rating-6-2"><input id="rating-6-2" name="rating-6" type="radio" value="2"> 2</label>
+            <label for="rating-6-3"><input id="rating-6-3" name="rating-6" type="radio" value="3"> 3</label>
+            <label for="rating-6-4"><input id="rating-6-4" name="rating-6" type="radio" value="4"> 4</label>
+            <label for="rating-6-5"><input id="rating-6-5" name="rating-6" type="radio" value="5"> 5</label>
+          </fieldset>
+          <fieldset>
+            <legend>7.- ¿La documentación presentada durante el servicio ha sido completa y correcta.?</legend>
+            <label for="rating-7-1"><input id="rating-7-1" name="rating-7" type="radio" value="1"> 1</label>
+            <label for="rating-7-2"><input id="rating-7-2" name="rating-7" type="radio" value="2"> 2</label>
+            <label for="rating-7-3"><input id="rating-7-3" name="rating-7" type="radio" value="3"> 3</label>
+            <label for="rating-7-4"><input id="rating-7-4" name="rating-7" type="radio" value="4"> 4</label>
+            <label for="rating-7-5"><input id="rating-7-5" name="rating-7" type="radio" value="5"> 5</label>
+          </fieldset>
+        </section>
+
+        <section class="binary-questions" aria-label="Preguntas de sí o no">
+          <fieldset>
+            <legend>8.- ¿Recomendaría nuestros servicios de control de plagas a Familiares, Amigos y/o conocidos?</legend>
+            <label for="yes-no-8-yes"><input id="yes-no-8-yes" name="yes-no-8" type="radio" value="si"> SI</label>
+            <label for="yes-no-8-no"><input id="yes-no-8-no" name="yes-no-8" type="radio" value="no"> NO</label>
+          </fieldset>
+          <fieldset>
+            <legend>9.- ¿Conoce nuestra cartera de servicios? (se le dio a conocer)</legend>
+            <label for="yes-no-9-yes"><input id="yes-no-9-yes" name="yes-no-9" type="radio" value="si"> SI</label>
+            <label for="yes-no-9-no"><input id="yes-no-9-no" name="yes-no-9" type="radio" value="no"> NO</label>
+          </fieldset>
+        </section>
+
+        <section class="portfolio" aria-label="Cartera de servicios">
+          <fieldset>
+            <legend>① Control de fauna nociva</legend>
+            <label for="portfolio-1-yes"><input id="portfolio-1-yes" name="portfolio-1" type="radio" value="si"> SI</label>
+            <label for="portfolio-1-no"><input id="portfolio-1-no" name="portfolio-1" type="radio" value="no"> NO</label>
+          </fieldset>
+          <fieldset>
+            <legend>②Sanitización</legend>
+            <label for="portfolio-2-yes"><input id="portfolio-2-yes" name="portfolio-2" type="radio" value="si"> SI</label>
+            <label for="portfolio-2-no"><input id="portfolio-2-no" name="portfolio-2" type="radio" value="no"> NO</label>
+          </fieldset>
+          <fieldset>
+            <legend>③ Control del mosco</legend>
+            <label for="portfolio-3-yes"><input id="portfolio-3-yes" name="portfolio-3" type="radio" value="si"> SI</label>
+            <label for="portfolio-3-no"><input id="portfolio-3-no" name="portfolio-3" type="radio" value="no"> NO</label>
+          </fieldset>
+          <fieldset>
+            <legend>④ Control de mosca</legend>
+            <label for="portfolio-4-yes"><input id="portfolio-4-yes" name="portfolio-4" type="radio" value="si"> SI</label>
+            <label for="portfolio-4-no"><input id="portfolio-4-no" name="portfolio-4" type="radio" value="no"> NO</label>
+          </fieldset>
+          <fieldset>
+            <legend>⑤ Tratamiento Preventivo contra termita</legend>
+            <label for="portfolio-5-yes"><input id="portfolio-5-yes" name="portfolio-5" type="radio" value="si"> SI</label>
+            <label for="portfolio-5-no"><input id="portfolio-5-no" name="portfolio-5" type="radio" value="no"> NO</label>
+          </fieldset>
+          <fieldset>
+            <legend>⑥ Tratamiento Correctivo contra termita</legend>
+            <label for="portfolio-6-yes"><input id="portfolio-6-yes" name="portfolio-6" type="radio" value="si"> SI</label>
+            <label for="portfolio-6-no"><input id="portfolio-6-no" name="portfolio-6" type="radio" value="no"> NO</label>
+          </fieldset>
+        </section>
+
+        <section class="open-answer">
+          <label for="feedback">10.- ¿Hay algo que podamos hacer para brindarle un mejor servicio? Respuesta abierta: (por favor, escriba su opinión):</label>
+          <textarea id="feedback" name="feedback"></textarea>
+        </section>
+
+        <footer class="survey-footer">
+          Su opinión es muy importante para nosotros ya que nuestro compromiso principal es y será siempre la satisfacción de nuestros clientes, por ello quedamos a sus órdenes, para resolver cualquier duda, no sin antes agradecer de antemano su atención y colaboración brindada a esta encuesta.
+        </footer>
+      </form>
+      <div class="form-actions">
+        <button id="print-button" type="button">Imprimir</button>
+        <button id="save-pdf-button" type="button">Guardar como PDF</button>
+        <button id="clear-button" type="button">Limpiar</button>
+      </div>
+      <p id="pdf-help" class="pdf-help" hidden>En el diálogo de impresión selecciona Guardar como PDF</p>
+    </main>
+  </body>
+</html>
