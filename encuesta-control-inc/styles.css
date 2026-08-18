@@ -412,9 +412,10 @@ input[type="checkbox"]:checked {
 .binary-row > label {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: center;
+  gap: 4px;
   border-left: 1px solid var(--border);
-  padding-left: 5px;
+  padding: 0;
   font-size: 13px;
 }
 

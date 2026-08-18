@@ -16,3 +16,9 @@ test('imprime en carta sin acciones', async () => {
   assert.match(css, /@page\s*\{[\s\S]*size:\s*letter;/);
   assert.match(css, /@media\s+print\s*\{[\s\S]*\.form-actions[\s\S]*display:\s*none/);
 });
+
+test('centra las respuestas sí y no dentro de sus columnas', async () => {
+  const css = await readFile(cssUrl, 'utf8');
+  assert.match(css, /\.binary-row > label\s*\{[\s\S]*justify-content:\s*center;/);
+  assert.match(css, /\.binary-row > label\s*\{[\s\S]*gap:\s*4px;/);
+});
