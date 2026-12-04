@@ -24,7 +24,7 @@ Aplicación web tipo cuestionario para evaluar candidatos a una prueba vascular 
 
 ### v1.0 — Estructura base
 - ✅ Creación de `index.html` con 4 secciones: info, paciente, cuestionario, resultado
-- ✅ `style.css` con paleta HSDA
+- ✅ `style-v2.css` con paleta HSDA
 - ✅ `app.js` con lógica del cuestionario
 - ✅ Formulario con 5 campos: nombre, fecha, empresa, teléfono, correo
 
@@ -96,8 +96,7 @@ Aplicación web tipo cuestionario para evaluar candidatos a una prueba vascular 
 ```
 /Users/renefimbres/Documents/cuestionario comercializacion/
 ├── index.html              # Estructura HTML
-├── style.css               # Estilos (versión actual)
-├── style-v2.css            # Estilos (caché-bust alternativo)
+├── style-v2.css            # Estilos (versión actual)
 ├── app.js                  # Lógica del cuestionario
 ├── code.gs                 # Backend Google Apps Script
 ├── logo-hsda.png           # Logo Hospital San Diego

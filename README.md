@@ -21,7 +21,7 @@ Aplicación web tipo cuestionario para evaluar si una persona es candidata a una
 ## Archivos
 
 - `index.html` — Estructura
-- `style.css` — Estilos
+- `style-v2.css` — Estilos
 - `app.js` — Lógica del cuestionario
 - `code.gs` — Script de Google Apps Script (copiar a Apps Script)
 - `logo-hsda.png` — Logo Hospital San Diego de Alcalá
